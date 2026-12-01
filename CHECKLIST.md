@@ -18,5 +18,5 @@
 
 ## Nộp
 - [x] `git push`, mở repo trên GitHub thấy đủ file
-- [ ] Repo **public**, không có token hay thông tin cá nhân
+- [x] Repo **public**, không có token hay thông tin cá nhân
 - [ ] Dán link repo lên LMS trước hạn
